@@ -1,0 +1,17 @@
+/* ДИЗАЙН-ТОКЕНЫ VIRELQUO. Меняете цвет или шрифт здесь — меняется весь сайт. */
+@theme {
+  --color-bg: #10100f;
+  --color-surface: #191816;
+  --color-card: #211f1b;
+  --color-accent: #c6a77b;
+  --color-accent-deep: #8d7254;
+  --color-ink: #f1eee8;
+  --color-muted: #96918a;
+  --color-line: #322f29;
+  --color-danger: #d98c7a;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-manrope), "Manrope", system-ui, sans-serif;
+
+  --radius-card: 14px;
+}
